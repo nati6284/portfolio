@@ -1,4 +1,4 @@
-import logo from "./logo.svg";
+
 import "./App.css";
 import { Pages } from "./components/pages/Pages";
 import AOS from "aos";

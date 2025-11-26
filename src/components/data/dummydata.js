@@ -1,4 +1,22 @@
-import { Settings, CropRotate, ViewInAr, PieChart, Code, BarChart, CloudOutlined, FavoriteBorder, Public, PersonOutlined, AddLocationAltOutlined, PhoneIphone, EmailOutlined, Facebook, Twitter, Instagram, YouTube } from "@mui/icons-material"
+import {
+  Settings,
+  CropRotate,
+  ViewInAr,
+  PieChart,
+  Code,
+  BarChart,
+  CloudOutlined,
+  FavoriteBorder,
+  Public,
+  PersonOutlined,
+  AddLocationAltOutlined,
+  PhoneIphone,
+  EmailOutlined,
+  Facebook,
+  Twitter,
+  Instagram,
+  YouTube,
+} from "@mui/icons-material";
 
 export const navlink = [
   {
@@ -29,23 +47,24 @@ export const navlink = [
     url: "/contact",
     text: "Contact",
   },
-]
+];
 export const home = [
   {
     text: "HELLO I'M",
-    name: "ALAMIN MUSA",
-    post: "WEB DESIGNER",
+    name: "NATNAEL ABERA",
+    post: "SOFTWARE DEVELOPER",
     design: "UI / UX DESIGNER",
     desc: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book",
   },
-]
+];
 export const about = [
   {
     desc: "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur",
-    desc1: "magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor si voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur",
+    desc1:
+      "magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor si voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur",
     cover: "./images/man.png",
   },
-]
+];
 export const services = [
   {
     id: 1,
@@ -83,7 +102,7 @@ export const services = [
     title: "Awesome Support",
     desc: "Lorem Ipsum simply text of the printing and type setting industry when an unknown printing simply",
   },
-]
+];
 export const project = [
   {
     id: 1,
@@ -109,7 +128,7 @@ export const project = [
     num: "1446",
     title: "LIENS OF CODE",
   },
-]
+];
 export const portfolio = [
   {
     id: 1,
@@ -153,7 +172,7 @@ export const portfolio = [
     category: "development",
     title: "Brex Logo",
   },
-]
+];
 export const testimonials = [
   {
     id: 1,
@@ -176,7 +195,7 @@ export const testimonials = [
     name: "GorkCoder",
     post: "React Developer",
   },
-]
+];
 export const blog = [
   {
     id: 1,
@@ -202,7 +221,7 @@ export const blog = [
     desc: "Lorem Ipsum has been standard. Lorem Ipsum is simply text of the printing and typesetting industry. Lorem Ipsum has been",
     cover: "./images/blog/b3.png",
   },
-]
+];
 export const contact = [
   {
     icon: <AddLocationAltOutlined />,
@@ -219,7 +238,7 @@ export const contact = [
     text1: "hello@thetheme.io",
     text2: "inf0@brex-theme.io",
   },
-]
+];
 export const social = [
   {
     icon: <Facebook />,
@@ -233,4 +252,4 @@ export const social = [
   {
     icon: <YouTube />,
   },
-]
+];
